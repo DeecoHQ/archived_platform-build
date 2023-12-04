@@ -2,7 +2,6 @@
 module.exports = {
   reactStrictMode: true
 };
-
 module.exports = {
   images: {
     remotePatterns: [
@@ -15,10 +14,4 @@ module.exports = {
     ]
   }
 };
-
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  output: 'standalone'
-};
-
 module.exports = nextConfig;

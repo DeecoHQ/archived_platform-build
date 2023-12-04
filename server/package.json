@@ -1,10 +1,10 @@
 {
   "type": "module",
   "scripts": {
-    "start": "node ./app.js",
-    "dev": "node --no-warnings --loader ts-node/esm --watch ./src/app.ts",
+    "start": "node init && node ./app.js",
+    "dev": "node init && node --no-warnings --loader ts-node/esm --watch ./src/app.ts",
     "lint": "npx eslint .",
-    "build": "tsc",
+    "build": "node init && tsc",
     "format": "prettier --write .",
     "pre-commit": "lint-staged"
   },
